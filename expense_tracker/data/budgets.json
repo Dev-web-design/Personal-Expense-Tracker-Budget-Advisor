@@ -1,0 +1,17 @@
+{
+  "Needs": {
+    "Food": 6000,
+    "Rent": 9000,
+    "Transport": 2000,
+    "Bills": 2500
+  },
+  "Wants": {
+    "Entertainment": 2000,
+    "Shopping": 3000,
+    "Eating Out": 2500
+  },
+  "Other": {
+    "Health": 1500,
+    "Education": 2000
+  }
+}

@@ -1,0 +1,150 @@
+txn_id,date,type,category,amount,note
+1,2026-06-01,Expense,Rent,9000,Hostel/PG rent
+2,2026-06-02,Income,Allowance,12000,Monthly allowance
+3,2026-06-02,Expense,Entertainment,481.76,Movie
+4,2026-06-03,Expense,Bills,901.52,Electricity
+5,2026-06-04,Expense,Food,182.59,Vegetables
+6,2026-06-06,Expense,Eating Out,624.19,Pizza
+7,2026-06-07,Income,Freelance,2500,Client payment
+8,2026-06-08,Income,Freelance,2500,Client payment
+9,2026-06-08,Expense,Transport,290.69,Auto
+10,2026-06-08,Expense,Eating Out,656.73,Pizza
+11,2026-06-11,Income,Freelance,3000,
+12,2026-06-12,Expense,Food,434.95,Milk & bread
+13,2026-06-12,Expense,Transport,338.62,Metro
+14,2026-06-12,Expense,Entertainment,399.9,Movie
+15,2026-06-13,Expense,Education,1311.91,Books
+16,2026-06-15,Expense,Bills,901.03,Electricity
+17,2026-06-15,Expense,Transport,227.63,Auto
+18,2026-06-15,Expense,Transport,172.36,Cab
+19,2026-06-18,Expense,Food,324.5,Groceries
+20,2026-06-18,Expense,Food,254.72,Vegetables
+21,2026-06-19,Expense,Entertainment,380.82,Gaming
+22,2026-06-21,Expense,Eating Out,500.15,Lunch with friends
+23,2026-06-22,Expense,Shopping,636.25,Accessories
+24,2026-06-25,Expense,Eating Out,281.17,Lunch with friends
+25,2026-06-25,Expense,Education,379.83,Course
+26,2026-06-27,Income,Freelance,4500,
+27,2026-06-27,Expense,Eating Out,565.62,Cafe
+28,2026-06-28,Expense,Food,369.88,Vegetables
+29,2026-07-01,Expense,Rent,9000,Hostel/PG rent
+30,2026-07-02,Income,Allowance,12000,Monthly allowance
+30,2026-07-02,Income,Allowance,12000,Monthly allowance
+31,2026-07-02,Expense,Food,640.09,Vegetables
+32,2026-07-03,Expense,Food,330.65,Groceries
+33,2026-07-03,Expense,Food,680.88,Groceries
+34,2026-07-06,Expense,Entertainment,338.12,OTT plan
+35,2026-07-06,Expense,Transport,103.6,Cab
+36,2026-07-07,Expense,Transport,320.31,Metro
+37,2026-07-08,Expense,Eating Out,641.78,Cafe
+38,2026-07-09,Expense,Food,506.46,Milk & bread
+39,2026-07-15,Expense,Food,473.29,Milk & bread
+40,2026-07-17,Expense,Food,691.57,Groceries
+41,2026-07-18,Expense,,671.22,Movie
+42,2026-07-18,Expense,Shopping,1230.9,Stationery
+43,2026-07-19,Expense,Food,165.78,Groceries
+44,2026-07-19,Expense,Food,249.23,Milk & bread
+45,2026-07-20,Expense,Education,1399.16,Books
+46,2026-07-21,Income,Freelance,2500,Client payment
+47,2026-07-22,Expense,Bills,912.66,Electricity
+48,2026-07-22,Expense,Shopping,455.89,Accessories
+49,2026-07-25,Income,Freelance,2500,Client payment
+50,2026-07-25,Income,Freelance,8000,Client payment
+51,2026-07-27,Expense,Transport,69.37,Cab
+52,2026-07-27,Expense,Transport,71.39,Auto
+53,2026-08-01,Expense,Rent,9000,Hostel/PG rent
+54,2026-08-01,Expense,Transport,373.74,Auto
+55,2026-08-01,Expense,Transport,395.28,Cab
+56,2026-08-02,Income,Allowance,,Monthly allowance
+57,2026-08-02,Expense,Transport,230.61,Metro
+58,2026-08-03,Expense,Food,496.97,Vegetables
+59,2026-08-03,Expense,Transport,79.01,Metro
+60,2026-08-05,Expense,Entertainment,309.57,OTT plan
+61,2026-08-06,Expense,Transport,216.05,Metro
+62,2026-08-07,Expense,Bills,686.16,Mobile recharge
+63,2026-08-10,Income,Freelance,8000,Client payment
+64,2026-08-11,Income,Freelance,3000,Client payment
+65,2026-08-13,Expense,Food,514.23,Groceries
+66,2026-08-14,Income,Freelance,2500,Client payment
+67,2026-08-18,Income,Freelance,3000,Client payment
+68,2026-08-18,Expense,Transport,238.31,Metro
+69,2026-08-19,Expense,Bills,434.44,Mobile recharge
+70,2026-08-20,Expense,Education,304.14,Course
+71,2026-08-21,Expense,Entertainment,699.18,Gaming
+72,2026-08-21,Expense,Eating Out,274.06,Lunch with friends
+73,2026-08-22,Expense,Transport,44.7,Cab
+74,2026-08-22,Expense,Transport,147.06,Cab
+75,2026-08-23,Expense,Eating Out,211.49,Lunch with friends
+76,2026-08-26,Expense,Food,151.62,Vegetables
+77,2026-08-26,Expense,Eating Out,524.02,Pizza
+78,2026-08-28,Expense,Shopping,2431.79,Clothes
+79,2026-09-01,Expense,Rent,9000,Hostel/PG rent
+79,2026-09-01,Expense,Rent,9000,Hostel/PG rent
+80,2026-09-02,Income,Allowance,12000,Monthly allowance
+81,2026-09-02,Expense,Transport,122.91,Metro
+82,2026-09-04,Expense,Shopping,762.17,Accessories
+83,2026-09-05,Expense,Transport,338.8,Auto
+84,2026-09-06,Expense,Health,226.88,Clinic
+85,2026-09-07,Income,Freelance,8000,Client payment
+86,2026-09-08,Income,Freelance,4500,Client payment
+87,2026-09-09,Expense,Entertainment,704.84,Movie
+88,2026-09-09,Expense,Food,645.02,Groceries
+89,2026-09-10,Expense,Food,762.44,Groceries
+90,2026-09-11,Expense,Transport,336.86,Metro
+91,2026-09-11,Expense,Shopping,354.53,Accessories
+92,2026-09-13,Expense,Education,562.86,Books
+93,2026-09-18,Expense,Transport,126.92,Cab
+94,2026-09-19,Expense,Eating Out,690.86,Cafe
+95,2026-09-20,Expense,Entertainment,718.89,Gaming
+96,2026-09-21,Expense,Transport,295.52,Auto
+97,2026-09-23,Expense,Eating Out,125.61,Cafe
+98,2026-09-26,Expense,Food,381.19,Groceries
+99,2026-09-26,Expense,Food,847.41,Groceries
+100,2026-09-26,Expense,Food,597.43,Vegetables
+101,2026-09-28,Expense,Entertainment,175.67,OTT plan
+102,2026-10-01,Expense,Rent,9000,Hostel/PG rent
+103,2026-10-01,Expense,Transport,141.35,Auto
+104,2026-10-02,Income,Allowance,12000,Monthly allowance
+105,2026-10-04,Income,Freelance,8000,Client payment
+106,2026-10-04,Expense,Transport,236.24,Auto
+107,2026-10-05,Income,Freelance,6000,Client payment
+108,2026-10-08,Expense,Food,672.27,Groceries
+109,2026-10-08,Expense,Entertainment,432.27,Gaming
+110,2026-10-15,Expense,Shopping,1238.83,Clothes
+111,2026-10-16,Expense,Transport,193.6,Cab
+112,2026-10-16,Expense,Food,971.34,Milk & bread
+113,2026-10-17,Expense,Bills,323.75,Wi-Fi
+114,2026-10-18,Expense,Bills,525.51,Mobile recharge
+115,2026-10-18,Expense,Food,498.48,Milk & bread
+116,2026-10-20,Expense,Eating Out,670.35,Lunch with friends
+117,2026-10-21,Income,Freelance,3000,Client payment
+118,2026-10-21,Expense,Eating Out,369.34,Lunch with friends
+119,2026-10-21,Expense,Food,213.6,Milk & bread
+120,2026-10-21,Expense,Shopping,460.22,Stationery
+121,2026-10-22,Expense,Eating Out,594.69,Lunch with friends
+122,2026-10-23,Expense,Entertainment,253.19,Gaming
+123,2026-10-24,Expense,Food,648.7,Groceries
+124,2026-10-25,Expense,Transport,32.05,Metro
+125,2026-10-27,Expense,Eating Out,558.05,Pizza
+126,2026-11-01,Expense,Rent,9000,Hostel/PG rent
+127,2026-11-01,Expense,Food,445.52,Groceries
+128,2026-11-02,Income,Allowance,12000,Monthly allowance
+129,2026-11-02,Expense,Transport,80.21,Auto
+130,2026-11-05,Expense,Health,1006.56,Clinic
+131,2026-11-08,Expense,Transport,301.81,Auto
+132,2026-11-12,Income,Freelance,6000,Client payment
+133,2026-11-12,Expense,Transport,307.14,Metro
+134,2026-11-14,Expense,Food,455.7,Groceries
+135,2026-11-16,Expense,Food,810.49,Groceries
+136,2026-11-18,Expense,Bills,433.73,Mobile recharge
+137,2026-11-19,Expense,Food,465.11,Milk & bread
+138,2026-11-20,Income,Freelance,6000,Client payment
+139,2026-11-20,Expense,Bills,1040.35,Electricity
+140,2026-11-22,Expense,Food,1590.93,Vegetables
+141,2026-11-23,Expense,Food,323.45,Groceries
+142,2026-11-23,Expense,Bills,763.53,Wi-Fi
+143,2026-11-24,Income,Freelance,3000,Client payment
+144,2026-11-25,Expense,Eating Out,242.76,Lunch with friends
+145,2026-11-25,Expense,Transport,319.06,Metro
+146,2026-11-27,Expense,Health,428.47,Clinic
+147,2026-11-27,Expense,Eating Out,671.7,Cafe
