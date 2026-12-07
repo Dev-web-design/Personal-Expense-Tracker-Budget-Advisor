@@ -1,0 +1,18 @@
+EXPENSE TRACKER - INSIGHTS SUMMARY
+========================================
+Cleaning: 149 rows loaded, 2 duplicates removed, 1 rows with missing amount dropped, 1 missing categories set to 'Uncategorized'.
+Clean records used: 146
+
+Total spent: Rs.110,828.76 | Total income: Rs.146,500.00
+Everyday expenses (rent excluded) - average: Rs.489.90 | Median: Rs.430.37 | Std dev: Rs.347.13
+Biggest category: Rent (Rs.54,000.00, 49% of spending)
+Smallest category: Uncategorized (Rs.671.22)
+Best saving month: 2026-10 (Rs.10,966.17)
+Worst saving month: 2026-08 (Rs.-1,262.43)
+Outlier expenses (> mean + 2 std = Rs.1,184): 6
+   - 2026-08-28 Shopping: Rs.2,431.79
+   - 2026-11-22 Food: Rs.1,590.93
+   - 2026-07-20 Education: Rs.1,399.16
+   - 2026-06-13 Education: Rs.1,311.91
+   - 2026-10-15 Shopping: Rs.1,238.83
+   - 2026-07-18 Shopping: Rs.1,230.90

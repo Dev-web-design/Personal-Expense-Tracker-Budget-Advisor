@@ -1,0 +1,24 @@
+digraph add_txn {
+  rankdir=TB; bgcolor="white"; nodesep=0.5; ranksep=0.3;
+  node [fontname="Helvetica", fontsize=12, style="filled", color="#444444", penwidth=1.1];
+  edge [fontname="Helvetica", fontsize=11, color="#444444"];
+  s  [label="Start: add_transaction()", shape=box, style="rounded,filled", fillcolor="#e7e7e7"];
+  c  [label="Input category", shape=parallelogram, fillcolor="#d4f3ea"];
+  qc [label="Empty?", shape=diamond, fillcolor="#fff3cc"];
+  d  [label="ask_date()\nrepeat until valid YYYY-MM-DD", shape=box, fillcolor="#cce3fd"];
+  a  [label="Input amount\nfloat(amount)", shape=parallelogram, fillcolor="#d4f3ea"];
+  qa [label="Number and\n> 0 ?", shape=diamond, fillcolor="#fff3cc"];
+  e  [label="Show error message\n(ValueError / InvalidAmountError)", shape=box, fillcolor="#fde3d3"];
+  m  [label="make_transaction() -> Expense / Income\nappend to list", shape=box, fillcolor="#cce3fd"];
+  sv [label="save_transactions() to CSV", shape=box, fillcolor="#cce3fd"];
+  p  [label="Print saved transaction", shape=parallelogram, fillcolor="#d4f3ea"];
+  x  [label="Return to menu", shape=box, style="rounded,filled", fillcolor="#e7e7e7"];
+  s -> c -> qc;
+  qc -> x [label=" yes"];
+  qc -> d [label=" no"];
+  d -> a -> qa;
+  qa -> e [label=" no"];
+  qa -> m [label=" yes"];
+  e -> x;
+  m -> sv -> p -> x;
+}

@@ -1,0 +1,21 @@
+digraph main_loop {
+  rankdir=TB; bgcolor="white"; nodesep=0.5; ranksep=0.35;
+  node [fontname="Helvetica", fontsize=12, style="filled", color="#444444", penwidth=1.1];
+  edge [fontname="Helvetica", fontsize=11, color="#444444"];
+  start [label="Start", shape=box, style="rounded,filled", fillcolor="#e7e7e7"];
+  load  [label="Load transactions.csv and budgets.json\n(bad / duplicate rows skipped)", shape=box, fillcolor="#cce3fd"];
+  menu  [label="Show menu (0-8)", shape=parallelogram, fillcolor="#d4f3ea"];
+  read  [label="Read choice", shape=parallelogram, fillcolor="#d4f3ea"];
+  q0    [label="Choice = 0?", shape=diamond, fillcolor="#fff3cc"];
+  qv    [label="Choice in 1-8?", shape=diamond, fillcolor="#fff3cc"];
+  err   [label="Print 'Invalid choice'\ncontinue", shape=box, fillcolor="#fde3d3"];
+  act   [label="Run chosen action\n1 add expense  2 add income  3 view recent\n4 search  5 frequency  6 budget alerts\n7 summary  8 analysis & charts", shape=box, fillcolor="#cce3fd"];
+  stop  [label="Goodbye - break loop", shape=box, style="rounded,filled", fillcolor="#e7e7e7"];
+  start -> load -> menu -> read -> q0;
+  q0 -> stop [label=" yes"];
+  q0 -> qv   [label=" no"];
+  qv -> err  [label=" no"];
+  qv -> act  [label=" yes"];
+  err -> menu [constraint=false];
+  act -> menu [constraint=false];
+}
